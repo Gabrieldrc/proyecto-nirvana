@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cmbno4a8yit55"]
+
+[ext_resource type="Script" uid="uid://brrmwhqudjlk5" path="res://src/actors/player/player.gd" id="1"]
+[ext_resource type="Script" uid="uid://c7dao62rheuj3" path="res://src/components/motion/velocity_component.gd" id="2"]
+[ext_resource type="Resource" path="res://src/actors/player/resources/player_movement_data.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://caplce1wv8yjm" path="res://icon.svg" id="4_6llfm"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1682615986]
+script = ExtResource("1")
+
+[node name="VelocityComponent" type="Node" parent="." unique_id=1276601405]
+script = ExtResource("2")
+movement_data = ExtResource("3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=899222560]
+texture = ExtResource("4_6llfm")
