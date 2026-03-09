@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="PlayerMovementData" format=3 uid="uid://bchybxh6rxxnu"]
+
+[ext_resource type="Script" uid="uid://c1aod53wtsvro" path="res://src/actors/player/resources/player_movement_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+gravity_scale = 3.0
